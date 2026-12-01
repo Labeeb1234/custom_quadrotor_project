@@ -1,0 +1,47 @@
+## Modded S500 Dimension Based Quadcoptor Design (ongoing)
+---
+### Model Constraints (Physical)
+- X-Frame + Quadcoptor
+- Total Weight (including payload): 3kg (max) / 2.5kg (nominal)
+- Dimensions same as s500 with tolerance --> similar but not the same , subject to changes
+- need a central part, the arm portion and the lower-part (power supply and landing gear with sufficient ground clearance)
+- Arm portion (hollow rod design): dimensions (L:  250mm-300mm, D0: 16mm, Di: 12mm) {carbon fibre tubing material like X500 to reduce deflection due to high thrust force within limits of the BLDC motors}
+- Min/Safe separation between rotor tips in quad-coptor aerodynamic analysis : 25%-33% of rotor diameter (recommended to keep 33%)
+- Let: propeller be of dimensions 10-45 inches (T-motor compatible with holybro 920kv bldc motors)
+	- let prop tip-to-tip clearance be: c --> found to be 136.94 for our current x-frame design
+	- wheel base (let it be square symmetrical) ==> wheel_base_len >= (2*254+c)mm
+- Need to design BLDC motor mount to the arm (done)
+	- Two part component
+	- **SHOULD I CONVERT TO PLUNGER TYPE DRONE DESIGN ??**  --> can be easily done
+- Design of the wheel_base/base_link
+	- max len: <= 139.94mm
+	- going for asymmetrically placed top and bottom plate design (check COG pos after everything) --> Decide sym/asym design based on the COG data
+	- **39mm** seems to be more than sufficient separation between top and bottom plates of the base_link and it keeps the design symmetric about the midplane of the base_link (about x-y) --> lets fix this and design and based on the dimensions of the electrical components re-design this parameter
+	- Note to self: 
+		- **Rib Thickness**: Make the rib thickness **40% to 60%** of the main wall thickness to prevent cosmetic "sink marks" during manufacturing
+	- Arm to base link joint (using Z16 aluminium arm joint foldable) {can handle x500 based systems and holybro thrusts} : 43g (weight/per component)
+	- fully closable design for using the top and bottom plates of the wheel base link 
+		- lower base_link done (for design draft-1) --> has an optional cover bracket to completely cover the drone components (optional to use)
+		- will need screw hold modification based on type of screws available for the cover bracket
+	- Inner Electronics Housing design
+		- PDB dimension limits hit (40mm max) :(
+	- FCU (pixhawk 6c) too big to be kept within top and bottom plates need an extra top cover to finally cover the FCU itself 
+		- FCU will be placed on top of the upper base link of the wheel base link
+	- Increased the dimensions of the wheel_base_link(upper and lower) to accomdate the electronic components better (1.4 times the og dimensions)
+- Designing the battery/power supply casing/holder attached to the lower base link (ongoing)
+	- need a robust permanant design
+	- plastic click lock type mechanism for easily locking in battery/power supply (6200mAh, 25C dimensions) as well as taking out the battery
+- Sensor Casing layer attached to bottom of the battery holder component
+- Top Cover (Draft-1) (completed)
+	- Umbrella shaped dome type cover
+-----
+Design Draft-2 
+- Mostly redesigning the outer covering of the new ust_coptor(quadcoptor) as an encasing for the internal wheel base link (3-layers from previous design
+- Finished the new redesign it now has a full top and bottom cover the downward placed electronics as well as the battery layers are covered and a better (atleast in design) top cover
+	- NEED TO DO A CFD sim of the cover designed and the overall drone structure without cover for drag force and properties comparison
+	- USING OPEN FOAM --> currently learning open foam for base problems and recalling my UG fluids concepts a bit for only this purpose for now, terms and governing
+	- [Boundary_Layer](https://cns.gatech.edu/~predrag/courses/PHYS-4421-04/lautrup/7.6/boundaries.pdf)
+	- equations [link_to_docs](https://doc.openfoam.com/2606/quickstart/)
+		- [link_to_a_community_guide](https://raw.githubusercontent.com/OpenFOAM/OpenFOAM-dev/master/doc/Guides/OpenFOAMUserGuide-A4.pdf)
+		- first test --> airfoil moving inside a water env at steady state condition (done)  (learning process of open foam) [omega](https://doc.cfd.direct/notes/cfd-general-principles/specific-dissipation-rate)
+		- 2nd test --> 
