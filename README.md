@@ -1,5 +1,20 @@
 ## Wake Boxes General Rule For Aerodynamic sims
 
+
+- **Revise the Fluids course UG**
+- [Boundary Layers_physics_based_analysis](https://cns.gatech.edu/~predrag/courses/PHYS-4421-04/lautrup/7.6/boundaries.pdf)
+- [Open Foam GUIDE very good stuff for reference](https://raw.githubusercontent.com/OpenFOAM/OpenFOAM-dev/master/doc/Guides/OpenFOAMUserGuide-A4.pdf) (note to future self(just in case):  read only the relevant chapters in case of doubts reading everything may not always be possible matey)
+- MIN REQUIRED IMPORTANT DOCS (basically the entire open foam workflow)
+  - Pre-Processing documentation open foam
+  - Mesh requirements for different RAS models --> [can also follow this too to understand few things](https://www.youtube.com/watch?v=7jmS60TDBdU)
+  - Utilities
+  - Processing
+  - Post-processing
+- Most problems I use RAS/RANS family of turbulence models for my purpose
+- Check CPU parallelization process as of now almost all simulation I do are serialized on CPU
+- Check GPU computation process using the 3-party plugin for GPU computation (not sure if it works properly) [link](https://www.openfoam.com/news/main-news/openfoam-v2606/infrastructure)
+- Need to test (AI based post proc analysis assistant)MCP servers-to-ParaView for post processing analysis to cover design suggestion that I might overlook
+
 Sizing and Placement Guidelines
 ----
 
