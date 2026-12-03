@@ -14,7 +14,7 @@
 - Check CPU parallelization process as of now almost all simulation I do are serialized on CPU
 - Check GPU computation process using the 3-party plugin for GPU computation (not sure if it works properly) [link](https://www.openfoam.com/news/main-news/openfoam-v2606/infrastructure)
 - Need to test (AI based post proc analysis assistant)MCP servers-to-ParaView for post processing analysis to cover design suggestion that I might overlook
-
+- [Courant-Friedricks-Lewy](https://www.simscale.com/knowledge-base/what-is-a-courant-number/)
 
 ## Wake Boxes General Rule For Aerodynamic sims
 ---
