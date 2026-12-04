@@ -28,3 +28,10 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 - Start ahead of the trailing edge. Overlap the upstream face of the wakebox with the body itself rather than starting right at the rear bumper or trailing edge. This ensures smooth cell transitions where the boundary layer separates.
 - Scale by characteristic length (L). For automotive or bluff-body aerodynamics, extend the near-wake box roughly 1 to 1.5 body lengths downstream and the far-wake box 3 to 5 body lengths downstream. Make the width and height 1.2 to 1.5 times the frontal projection to contain lateral vortex expansion.
 - Align with nCellsBetweenLevels. Set nCellsBetweenLevels to at least 3 or 4 in castellatedMeshControls so snappyHexMesh creates buffer layers between your wakebox levels.
+
+
+## Analysis
+- Listing the basic stuff to start with after any CFD analysis for things I work with (for future me)
+
+  **ADDING IMG HERE**
+
