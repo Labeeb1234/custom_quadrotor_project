@@ -35,3 +35,6 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 
   **ADDING IMG HERE**
 
+
+- **Note** : These quantities are just for a start for the complete analysis(only required in case of critical engineering) time should be taken and quantities should analyzed through recursive sim iterations. For this current project only rough ideas are required here constrains are relaxed upto a limit 
+
