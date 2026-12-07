@@ -29,11 +29,20 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 - Scale by characteristic length (L). For automotive or bluff-body aerodynamics, extend the near-wake box roughly 1 to 1.5 body lengths downstream and the far-wake box 3 to 5 body lengths downstream. Make the width and height 1.2 to 1.5 times the frontal projection to contain lateral vortex expansion.
 - Align with nCellsBetweenLevels. Set nCellsBetweenLevels to at least 3 or 4 in castellatedMeshControls so snappyHexMesh creates buffer layers between your wakebox levels.
 
+## Parallelization of Simulation Runs
+----
+- Parallelization through CPUs
+  - [tutorial_video](https://www.youtube.com/watch?v=YdYHDMygNPU) --> just do as is nothing extra it works most of the time for further optimization please check other optional params in the decomposeParDict file before Mesh decomposition
+  - [Doc](https://doc.openfoam.com/2606/tools/parallel/)
+  - Use AI in case you don't want to spent time tweaking this
+- Parallelization through GPUs (need to check later on when I get some sidetracking time)
+  - **TBA** 
+
 
 ## Analysis
 - Listing the basic stuff to start with after any CFD analysis for things I work with (for future me)
 
-<img width="3456" height="4608" alt="open_foam_pp_checklist_self" src="https://github.com/user-attachments/assets/e77fe670-e5d5-4ef9-8c4a-619b679edde7" />
+<img width="640" height="480" alt="open_foam_pp_checklist_self" src="https://github.com/user-attachments/assets/e77fe670-e5d5-4ef9-8c4a-619b679edde7" />
 
 
 - **Note** : These quantities are just for a start for the complete analysis(only required in case of critical engineering) time should be taken and quantities should analyzed through recursive sim iterations. For this current project only rough ideas are required here constrains are relaxed upto a limit 
