@@ -47,3 +47,6 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 
 - **Note** : These quantities are just for a start for the complete analysis(only required in case of critical engineering) time should be taken and quantities should analyzed through recursive sim iterations. For this current project only rough ideas are required here constrains are relaxed upto a limit 
 
+
+## [Absolutely goated guide w/0 any garbage](https://github.com/djeada/OpenFoam-Tutorials/blob/main/notes/10_icofoam_solver_analysis.md)
+## Use [CFD-pilot_website](https://cfdpilot.com) for further debugging of simulation setup and runs and post-processing
