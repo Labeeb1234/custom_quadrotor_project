@@ -33,7 +33,7 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 ----
 - Parallelization through CPUs
   - [tutorial_video](https://www.youtube.com/watch?v=YdYHDMygNPU) --> just do as is nothing extra it works most of the time for further optimization please check other optional params in the decomposeParDict file before Mesh decomposition
-  - [Doc](https://doc.openfoam.com/2606/tools/parallel/)
+  - [use_this_goated_guide_instead_of_docs_which_is_too_minimal](https://github.com/djeada/OpenFoam-Tutorials/blob/main/notes/10_icofoam_solver_analysis.md)
   - Use AI in case you don't want to spent time tweaking this
 - Parallelization through GPUs (need to check later on when I get some sidetracking time)
   - **TBA** 
