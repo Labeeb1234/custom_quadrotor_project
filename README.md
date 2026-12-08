@@ -30,6 +30,7 @@ Proper wakebox sizing balances drag/downforce accuracy against total cell count 
 - Align with nCellsBetweenLevels. Set nCellsBetweenLevels to at least 3 or 4 in castellatedMeshControls so snappyHexMesh creates buffer layers between your wakebox levels.
 
 ## Parallelization of Simulation Runs
+
 ----
 - Parallelization through CPUs
   - [tutorial_video](https://www.youtube.com/watch?v=YdYHDMygNPU) --> just do as is nothing extra it works most of the time for further optimization please check other optional params in the decomposeParDict file before Mesh decomposition
