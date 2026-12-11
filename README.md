@@ -6,7 +6,7 @@
 - [Open Foam GUIDE very good stuff for reference](https://raw.githubusercontent.com/OpenFOAM/OpenFOAM-dev/master/doc/Guides/OpenFOAMUserGuide-A4.pdf) (note to future self(just in case):  read only the relevant chapters in case of doubts reading everything may not always be possible matey)
 - MIN REQUIRED IMPORTANT DOCS (basically the entire open foam workflow)
   - Pre-Processing documentation open foam
-  - ### **NOTE_TO_SELF**: AFTER PRE-PROC use **checkMesh** and check the condition of the final system meshes, very important for setting the processing parameter downstream
+  - ### **NOTE_TO_SELF**: AFTER PRE-PROC use **checkMesh** and check the condition of the final system meshes; very important for setting the processing parameter downstream
   - Mesh requirements for different RAS models --> [can also follow this too to understand few things](https://www.youtube.com/watch?v=7jmS60TDBdU)
   - Utilities
   - Processing
