@@ -1,5 +1,6 @@
 # Hardware
 
+**Photo of the modded Quadcoptor TBA** --> as of now its just the X500 frame with slight modification on the landing gears for the using the UAV for a specific use case
 
 
 
