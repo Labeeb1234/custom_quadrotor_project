@@ -1,3 +1,14 @@
+# Hardware
+
+
+
+
+## PS: This isn't the custom hardware, this is basically just the X500 with a few modification for specialized use case
+
+
+
+
+
 # Open FOAM STUFF
 ---
 
